@@ -1,0 +1,11 @@
+firmware/planner.c:34:13:sort_ranks	140	static
+firmware/planner.c:68:13:next_deadline	28	static
+firmware/planner.c:181:13:build_order	148	static
+firmware/planner.c:220:17:required_reads	140	static
+firmware/planner.c:291:12:choose_shared_order	504	dynamic,bounded
+firmware/planner.c:94:5:frame_fits	36	static
+firmware/planner.c:119:5:plan_fits	88	static
+firmware/planner.c:274:12:try_order	100	dynamic,bounded
+firmware/planner.c:150:9:latest_launch	48	static
+firmware/planner.c:457:5:choose_plan	100	dynamic,bounded
+firmware/planner.c:529:10:prune_plan	44	dynamic,bounded

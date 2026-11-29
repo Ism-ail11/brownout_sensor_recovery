@@ -1,0 +1,4 @@
+firmware/main.c:28:13:load_cache	32	static
+firmware/main.c:199:13:set_timing_level	24	static
+firmware/main.c:115:12:choose_with_cache	108	static
+firmware/main.c:288:6:firmware_entry	804	dynamic,bounded

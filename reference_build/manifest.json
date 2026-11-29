@@ -1,0 +1,7 @@
+{
+  "disassembly_sha256": "b614b3b5cf7e8bfbc58406fa523999c1765d0d4f907fbec8ec167d3f3cf242dd",
+  "elf_sha256": "7d602b27742c4f892b5084e47c871a265fc4c7a74071f5fbb4f088be1560b438",
+  "firmware_compiler": "gcc (Debian 14.2.0-19) 14.2.0",
+  "linker": "GNU ld (GNU Binutils for Debian) 2.44",
+  "objdump": "GNU objdump (GNU Binutils for Debian) 2.44"
+}

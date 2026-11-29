@@ -1,0 +1,77 @@
+
+Discarded input sections
+
+ .comment       0x00000000       0x20 build/planner.o
+ .note.GNU-stack
+                0x00000000        0x0 build/planner.o
+ .comment       0x00000000       0x20 build/main.o
+ .note.GNU-stack
+                0x00000000        0x0 build/main.o
+ .note.GNU-stack
+                0x00000000        0x0 build/start.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+flash            0x00100000         0x00008000         xr
+ram              0x00200000         0x00002000         rw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+
+.text           0x00100000     0x18f4
+ *(.text.init)
+ .text.init     0x00100000        0xb build/start.o
+                0x00100000                _start
+ *(.text .text.*)
+ .text          0x0010000b      0xdde build/planner.o
+                0x001006ef                frame_fits
+                0x0010077a                plan_fits
+                0x00100897                latest_launch
+                0x00100962                choose_plan
+                0x00100d76                prune_plan
+ .text          0x00100de9      0xb0b build/main.o
+                0x00101106                firmware_entry
+ .text          0x001018f4        0x0 build/start.o
+
+.iplt           0x001018f4        0x0
+ .iplt          0x001018f4        0x0 build/planner.o
+
+.rel.dyn        0x001018f4        0x0
+ .rel.got       0x001018f4        0x0 build/planner.o
+ .rel.iplt      0x001018f4        0x0 build/planner.o
+
+.rodata
+ *(.rodata .rodata.*)
+
+.data           0x00200000        0x0
+ *(.data .data.*)
+ .data          0x00200000        0x0 build/planner.o
+ .data          0x00200000        0x0 build/main.o
+ .data          0x00200000        0x0 build/start.o
+
+.got            0x00200000        0x0
+ .got           0x00200000        0x0 build/planner.o
+
+.got.plt        0x00200000        0x0
+ .got.plt       0x00200000        0x0 build/planner.o
+
+.igot.plt       0x00200000        0x0
+ .igot.plt      0x00200000        0x0 build/planner.o
+
+.bss            0x00200000        0x0
+ *(.bss .bss.*)
+ .bss           0x00200000        0x0 build/planner.o
+ .bss           0x00200000        0x0 build/main.o
+ .bss           0x00200000        0x0 build/start.o
+ *(COMMON)
+
+/DISCARD/
+ *(.comment)
+ *(.note*)
+ *(.eh_frame*)
+LOAD build/planner.o
+LOAD build/main.o
+LOAD build/start.o
+OUTPUT(build/firmware.elf elf32-iamcu)

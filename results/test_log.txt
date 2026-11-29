@@ -1,0 +1,53 @@
+make: TMPDIR value /tmp: No such file or directory
+make: using default temporary directory '/tmp'
+python3 -m scripts.build
+Built MCU image and simulator in build
+python3 -m unittest discover -s tests -v
+test_csv_never_turns_unavailable_metrics_into_zero (test_analysis.AnalysisTests.test_csv_never_turns_unavailable_metrics_into_zero) ... ok
+test_full_analysis_pipeline_with_small_campaign (test_analysis.AnalysisTests.test_full_analysis_pipeline_with_small_campaign) ... ok
+test_paired_timing_uses_only_shared_valid_outcomes (test_analysis.AnalysisTests.test_paired_timing_uses_only_shared_valid_outcomes) ... ok
+test_bound_search_matches_exhaustive_level_and_order (test_fallback.FallbackTests.test_bound_search_matches_exhaustive_level_and_order) ... ok
+test_early_checks_preserve_every_success_in_uninterrupted_attempts (test_fallback.FallbackTests.test_early_checks_preserve_every_success_in_uninterrupted_attempts) ... ok
+test_fallback_setup_respects_power_cut (test_fallback.FallbackTests.test_fallback_setup_respects_power_cut) ... ok
+test_publication_guard_checks_real_timestamps_after_optimistic_plan (test_fallback.FallbackTests.test_publication_guard_checks_real_timestamps_after_optimistic_plan) ... ok
+test_search_can_find_a_valid_frame_below_the_midpoint (test_fallback.FallbackTests.test_search_can_find_a_valid_frame_below_the_midpoint) ... ok
+test_search_uses_exact_worst_case_plan_when_available (test_fallback.FallbackTests.test_search_uses_exact_worst_case_plan_when_available) ... ok
+test_json_round_trip (test_model.InputTests.test_json_round_trip) ... ok
+test_reject_invalid_capture_ranges (test_model.InputTests.test_reject_invalid_capture_ranges) ... ok
+test_reject_overlapping_windows_and_future_initial_samples (test_model.InputTests.test_reject_overlapping_windows_and_future_initial_samples) ... ok
+test_reject_unknown_fault_event (test_model.InputTests.test_reject_unknown_fault_event) ... ok
+test_signed_indexed_address (test_model.InputTests.test_signed_indexed_address) ... ok
+test_unknown_instruction_fails_closed (test_model.InputTests.test_unknown_instruction_fails_closed) ... ok
+test_capture_offsets_change_the_best_order (test_planner.PlannerTests.test_capture_offsets_change_the_best_order) ... ok
+test_earliest_deadline_in_reverse_with_heterogeneous_age (test_planner.PlannerTests.test_earliest_deadline_in_reverse_with_heterogeneous_age) ... ok
+test_equal_readout_with_skew_failure_and_no_age_failure (test_planner.PlannerTests.test_equal_readout_with_skew_failure_and_no_age_failure) ... ok
+test_exact_fast_path_and_general_search_agree_on_cost (test_planner.PlannerTests.test_exact_fast_path_and_general_search_agree_on_cost) ... ok
+test_exact_timing_boundaries (test_planner.PlannerTests.test_exact_timing_boundaries) ... ok
+test_heterogeneous_upper_bounds_against_every_order (test_planner.PlannerTests.test_heterogeneous_upper_bounds_against_every_order) ... ok
+test_homogeneous_fast_path_against_every_order (test_planner.PlannerTests.test_homogeneous_fast_path_against_every_order) ... ok
+test_maximum_supported_channel_count (test_planner.PlannerTests.test_maximum_supported_channel_count) ... ok
+test_pruning_can_remove_a_remaining_read (test_planner.PlannerTests.test_pruning_can_remove_a_remaining_read) ... ok
+test_pruning_checks_margin_for_its_own_delay (test_planner.PlannerTests.test_pruning_checks_margin_for_its_own_delay) ... ok
+test_retained_frame_policies (test_planner.PlannerTests.test_retained_frame_policies) ... ok
+test_timestamp_cascade_needs_two_reads (test_planner.PlannerTests.test_timestamp_cascade_needs_two_reads) ... ok
+test_upper_endpoint_prediction_matches_all_independent_phase_endpoints (test_planner.PlannerTests.test_upper_endpoint_prediction_matches_all_independent_phase_endpoints) ... ok
+test_cut_during_capture_readout_and_each_nonvolatile_write (test_power.PowerTests.test_cut_during_capture_readout_and_each_nonvolatile_write) ... ok
+test_each_persistent_word_before_and_after_commit (test_power.PowerTests.test_each_persistent_word_before_and_after_commit) ... ok
+test_identical_replay_is_deterministic (test_power.PowerTests.test_identical_replay_is_deterministic) ... ok
+test_initial_slot_with_marker_clear_is_ignored (test_power.PowerTests.test_initial_slot_with_marker_clear_is_ignored) ... ok
+test_newest_committed_slot_wins (test_power.PowerTests.test_newest_committed_slot_wins) ... ok
+test_no_policy_can_publish_a_frame_that_fails_the_real_limits (test_power.PowerTests.test_no_policy_can_publish_a_frame_that_fails_the_real_limits) ... ok
+test_sensor_and_publication_faults_use_only_complete_records (test_power.PowerTests.test_sensor_and_publication_faults_use_only_complete_records) ... ok
+test_short_power_windows_need_persistent_partial_progress (test_power.PowerTests.test_short_power_windows_need_persistent_partial_progress) ... ok
+test_carry_both_committed_slots_through_timed_recovery (test_timed_history.TimedAndHistoryTests.test_carry_both_committed_slots_through_timed_recovery) ... ok
+test_covers_mixed_slot_zero_read_optimization_by_exhaustive_search (test_timed_history.TimedAndHistoryTests.test_covers_mixed_slot_zero_read_optimization_by_exhaustive_search) ... ok
+test_cut_interrupts_at_first_instruction_charged_to_boundary_tick (test_timed_history.TimedAndHistoryTests.test_cut_interrupts_at_first_instruction_charged_to_boundary_tick) ... ok
+test_exact_order_outperforms_greedy_anchor_in_tight_age_case (test_timed_history.TimedAndHistoryTests.test_exact_order_outperforms_greedy_anchor_in_tight_age_case) ... ok
+test_launch_retry_replaces_plan_that_expired_during_compute (test_timed_history.TimedAndHistoryTests.test_launch_retry_replaces_plan_that_expired_during_compute) ... ok
+test_mandatory_bound_and_shared_sort_preserve_global_minimum (test_timed_history.TimedAndHistoryTests.test_mandatory_bound_and_shared_sort_preserve_global_minimum) ... ok
+test_planning_instructions_advance_the_publication_clock (test_timed_history.TimedAndHistoryTests.test_planning_instructions_advance_the_publication_clock) ... ok
+
+----------------------------------------------------------------------
+Ran 43 tests in 8.321s
+
+OK

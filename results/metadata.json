@@ -1,0 +1,68 @@
+{
+  "bootstrap_draws": 1000,
+  "build": {
+    "disassembly_sha256": "b614b3b5cf7e8bfbc58406fa523999c1765d0d4f907fbec8ec167d3f3cf242dd",
+    "elf_sha256": "7d602b27742c4f892b5084e47c871a265fc4c7a74071f5fbb4f088be1560b438",
+    "firmware_compiler": "gcc (Debian 14.2.0-19) 14.2.0",
+    "linker": "GNU ld (GNU Binutils for Debian) 2.44",
+    "objdump": "GNU objdump (GNU Binutils for Debian) 2.44"
+  },
+  "i2c_planner_rates": [
+    600,
+    2400
+  ],
+  "main_replicates_per_cell": 120,
+  "outage_ticks": [
+    2,
+    8,
+    16,
+    32,
+    64,
+    112
+  ],
+  "policies": [
+    "exact_static",
+    "exact_pruned",
+    "refresh_all",
+    "boot_expiry",
+    "no_cascade",
+    "index_order",
+    "completion_stamp",
+    "nominal_timing",
+    "no_persistence",
+    "enumerate_all_last",
+    "nominal_fallback",
+    "search_fallback",
+    "search_with_early_checks",
+    "resort_per_last",
+    "ordered_greedy",
+    "exact_latest_only",
+    "exact_single_attempt",
+    "exact_full_search"
+  ],
+  "profiles": [
+    "equal_readout",
+    "capture_offsets",
+    "short_windows",
+    "wide_jitter"
+  ],
+  "python_version": "3.12.14",
+  "root_seed": 7310729,
+  "run_count": 87060,
+  "runs_with_invalid_publications": 0,
+  "scaling_channel_counts": [
+    3,
+    6,
+    9,
+    12
+  ],
+  "scenario_count": 9850,
+  "schema_version": 2,
+  "timed_planner_rates": [
+    0,
+    200,
+    600,
+    1800
+  ],
+  "trim_replicates_per_delay": 120
+}
