@@ -50,6 +50,6 @@ The record includes **87,060 simulated runs** across **9,850 scenarios**. The vi
 | `tests/` | Firmware verification, exhaustive comparisons, power cuts, timing, history, and statistics |
 | `reference_build/` | Reproduced MCU ELF, disassembly, linker map, stack estimates, and build manifest |
 | `results/` | Raw results, scenario archive, paired tables, figures, traces, and test log |
-| `docs/` | Algorithm proof, study protocol, and IEEE ESL paper outline |
+| `docs/` | Algorithm proof, and study protocol |
 
 Start with [the results report](results/REPORT.md) and [the proof](docs/ALGORITHM.md).
